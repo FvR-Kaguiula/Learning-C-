@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "C:\\Users\\Jose\\Documents\\Pruebas VISUAL STUDIO C++\\Pruebas\\Tmp\\Bucles.obj",
+            "outputs": [
+                "C:\\Users\\Jose\\Documents\\Pruebas VISUAL STUDIO C++\\Pruebas\\Tmp\\Bucles.cpp.obj.dt.module.json",
+                "C:\\Users\\Jose\\Documents\\Pruebas VISUAL STUDIO C++\\Pruebas\\Tmp\\Bucles.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

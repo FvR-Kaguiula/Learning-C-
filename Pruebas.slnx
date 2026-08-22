@@ -1,0 +1,10 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Bucles/Bucles.vcxproj" Id="4d3c52a3-6813-4711-9c64-0485b514eb75" />
+  <Project Path="Condicionales/Condicionales.vcxproj" Id="f422fe20-57fa-4d5e-8407-8ef8835e2239" />
+  <Project Path="Funciones/Funciones.vcxproj" Id="fe7c597e-280d-4a89-8315-9915508f3332" />
+  <Project Path="Pruebas/Pruebas.vcxproj" Id="82e2cab3-f588-4652-b47c-e5a761c841bf" />
+</Solution>
